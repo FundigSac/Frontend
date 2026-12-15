@@ -78,6 +78,10 @@ const nextConfig: NextConfig = {
   images: { loader: "custom", loaderFile: "./src/shared/media/image-loader.ts", minimumCacheTTL: 60 * 60 * 24 * 30, qualities: [60, 70, 72, 75, 85], imageSizes: [32, 48, 64, 96, 128, 256, 384, 480] },
   async redirects() {
     return [
+      // TEMPORAL (15/12/2026): la web nueva sigue en desarrollo y el público ve la antigua en fundigsac.com. Quien todavía llega aquí
+      // por www (DNS o redirección guardados) va a la antigua; ?inicio=1 evita el 301 fundigsac.com → www que guardó su navegador.
+      // QUITAR esta regla el día que www.fundigsac.com vuelva a apuntar a Vercel. fundigsac-web.vercel.app no se ve afectada.
+      { source: "/:path*", has: [{ type: "host", value: "www.fundigsac.com" }], destination: "https://fundigsac.com/:path*?inicio=1", permanent: false },
       // La ficha FUNDIGSAC con garantía extendida antes tenía otra URL.
       { source: "/productos/valvulas/valvula-compuerta-fundigsac-5-anos", destination: "/productos/valvulas/valvula-compuerta-fundigsac-garantia-extendida", permanent: true },
       // La ficha técnica FT-HD N° 002-2024 (4 páginas) fue reemplazada por la ficha de 2 páginas con fecha de descarga del día.
