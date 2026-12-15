@@ -182,7 +182,7 @@ export function ValveSheetView({ slug, options = NO_OPTIONS }: { slug: string; o
             {relatedGates.map((s) => (
               <li key={s}>
                 <Link href={`/productos/valvulas/${s}`} className={styles.relatedCard}>
-                  <Image src={GATE_THUMBS[s]?.image ?? "/media/catalog/compuerta-bridada.webp"} alt="" width={120} height={120} sizes="120px" />
+                  <Image src={GATE_THUMBS[s]?.image ?? "/media/catalog/compuerta-bridada-r2.webp"} alt="" width={120} height={120} sizes="120px" />
                   <span>
                     <strong>{GATE_THUMBS[s]?.name[lang] ?? s}</strong>
                     <small>{GATE_THUMBS[s]?.range}</small>

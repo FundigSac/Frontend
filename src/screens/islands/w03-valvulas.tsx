@@ -37,14 +37,14 @@ const VALVES: readonly { id: string; group: GroupId; images: readonly string[]; 
   { id: "compuerta", group: "compuerta", images: photos("valvula-hd", ["v-01", "v-02", "v-03", "v-04", "v-05"]), href: "/productos/valvulas/valvula-compuerta" },
   { id: "compuerta-fundigsac", group: "compuerta", images: photos("valvula-fundigsac", ["f-07", "f-02", "f-03", "f-04", "f-06"]), href: "/productos/valvulas/valvula-compuerta-fundigsac" },
   { id: "compuerta-garantia-extendida", group: "compuerta", images: photos("valvula-fundigsac-cuadrante", ["g-01", "g-02", "g-03", "g-04", "q-05"]), href: "/productos/valvulas/valvula-compuerta-fundigsac-garantia-extendida" },
-  { id: "acerrojada", group: "compuerta", images: ["/media/catalog/compuerta-acerrojada.webp"], href: "/productos/valvulas/valvula-compuerta-acerrojada" },
+  { id: "acerrojada", group: "compuerta", images: ["/media/catalog/compuerta-acerrojada-r2.webp"], href: "/productos/valvulas/valvula-compuerta-acerrojada" },
   { id: "luflex", group: "compuerta", images: ["/media/catalog/compuerta-luflex.webp"], href: "/productos/valvulas/valvula-embone-tipo-luflex" },
   { id: "mariposa", group: "mariposa", images: ["/media/valvulas-page/mariposa.webp"], href: "/productos/valvulas/valvula-mariposa" },
   { id: "check-swing", group: "control", images: ["/media/valvulas-page/check-swing.webp"], href: "/productos/valvulas/valvula-check-swing" },
   { id: "check-flex", group: "control", images: ["/media/valvulas-page/check-flex.webp"], href: "/productos/valvulas/valvula-check-flex" },
   { id: "reductora", group: "reduccion", images: ["/media/valvulas-page/valvula-reductora.webp"], href: "/productos/valvulas/valvula-reductora-de-presion" },
-  { id: "alivio", group: "reduccion", images: ["/media/catalog/valvula-alivio.webp"], href: "/productos/valvulas/valvula-de-alivio-bridada" },
-  { id: "flotadora", group: "reduccion", images: ["/media/catalog/valvula-flotadora.webp"], href: "/productos/valvulas/valvula-flotadora-bridada" },
+  { id: "alivio", group: "reduccion", images: ["/media/catalog/valvula-alivio-r2.webp"], href: "/productos/valvulas/valvula-de-alivio-bridada" },
+  { id: "flotadora", group: "reduccion", images: ["/media/catalog/valvula-flotadora-r2.webp"], href: "/productos/valvulas/valvula-flotadora-bridada" },
   { id: "aire", group: "aire", images: ["/media/valvulas-page/valvula-aire.webp"], href: "/productos/valvulas/valvula-de-aire-3-funciones-premium-vdap" },
 ];
 

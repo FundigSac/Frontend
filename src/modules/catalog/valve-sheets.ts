@@ -111,7 +111,7 @@ export const VALVE_SHEETS: readonly ValveSheet[] = [
   {
     slug: "valvula-check-flex",
     code: "VCFLEX",
-    image: img("check-flex"),
+    image: img("check-flex-r2"),
     range: "DN50 – DN300",
     title: "Válvula check flex hierro dúctil DN50-DN300",
     description: "Válvula check flex de hierro dúctil con disco flexible de EPDM y bridas ISO PN16, DN50 a DN300. Cierre automático para bombeo y redes de agua.",
@@ -174,7 +174,7 @@ export const VALVE_SHEETS: readonly ValveSheet[] = [
   {
     slug: "valvula-reductora-de-presion",
     code: "VRDP",
-    image: img("reductora-presion"),
+    image: img("reductora-presion-r2"),
     range: "DN50 – DN350",
     title: "Válvula reductora de presión DN50-DN350",
     description: "Válvula reductora de presión DN50 a DN350 para mantener estable la presión aguas abajo en redes de agua potable, riego e industria. Cotiza desde Lima.",
@@ -237,7 +237,7 @@ export const VALVE_SHEETS: readonly ValveSheet[] = [
   {
     slug: "valvula-compuerta-acerrojada",
     code: "VACER",
-    image: img("compuerta-acerrojada"),
+    image: img("compuerta-acerrojada-r2"),
     range: "DN50 – DN300",
     title: "Válvula compuerta acerrojada para HDPE",
     description: "Válvula de compuerta acerrojada de hierro dúctil con cuña de EPDM y clase ISO PN16, para tubería HDPE de 63 a 315 mm (DN50 a DN300). Cotiza desde Lima.",
@@ -359,7 +359,7 @@ export const VALVE_SHEETS: readonly ValveSheet[] = [
   {
     slug: "valvula-de-alivio-bridada",
     code: "VDA",
-    image: img("valvula-alivio"),
+    image: img("valvula-alivio-r2"),
     range: "DN50 – DN300",
     title: "Válvula de alivio bridada DN50 a DN300",
     description: "Válvula de alivio bridada de hierro dúctil, DN50 a DN300 y hasta 16 bar: protege la red de sobrepresiones y golpes de ariete en bombeo y agua potable.",
@@ -424,7 +424,7 @@ export const VALVE_SHEETS: readonly ValveSheet[] = [
   {
     slug: "valvula-flotadora-bridada",
     code: "VFLOT",
-    image: img("valvula-flotadora"),
+    image: img("valvula-flotadora-r2"),
     range: "DN50 – DN400",
     title: "Válvula flotadora bridada DN50 a DN400",
     description: "Válvula flotadora bridada de hierro dúctil, DN50 a DN400 y PN10/PN16: controla el nivel de tanques, cisternas y reservorios sin reboses. Cotiza en Lima.",

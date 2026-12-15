@@ -280,7 +280,7 @@ const SKIP_PRICE_LIST = new Set([...VALVE_SHEETS.map((s) => s.slug), "valvula-co
 /** Legacy sin datos: el nombre y la foto del catálogo público anterior, con el dato técnico por confirmar. */
 const LEGACY_VALVES = new Set(["valvula-guillotina", "valvula-mariposa-excentrica"]);
 
-const legacyImage = (p: PriceListProduct) => (p.slug === "valvula-guillotina" ? "/media/catalog/compuerta-cuchilla.webp" : p.image);
+const legacyImage = (p: PriceListProduct) => (p.slug === "valvula-guillotina" ? "/media/catalog/compuerta-cuchilla-r2.webp" : p.image);
 
 type PendingSeed = {
   slug: string;
