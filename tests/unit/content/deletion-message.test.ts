@@ -17,7 +17,7 @@ describe("solicitud de eliminación de cuenta", () => {
     );
     expect(subject).toBe("Eliminación de cuenta y datos · ELIM-20261016-ABCD · Ana Torres");
     expect(body).toContain("Fecha de la solicitud: 16/10/2026");
-    expect(body).toContain("RUC 20601839281");
+    expect(body).toContain("RUC 20611017643");
     expect(body).toContain("Nombres y apellidos: Ana Torres");
     expect(body).toContain("Correo para notificaciones: ana@empresa.pe");
     expect(body).toContain("Documento de identidad: No indicado (escribo desde el correo asociado a mi cuenta)");

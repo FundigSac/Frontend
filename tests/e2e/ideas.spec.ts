@@ -285,7 +285,7 @@ test.describe("X11-2 constancia del Libro de Reclamaciones", () => {
     await expect(receipt).toContainText("REC-2026-000123");
     await expect(receipt).toContainText(/Fecha de registro\s*10 de noviembre de 2026/);
     await expect(receipt).toContainText(/Plazo legal de respuesta\s*2 de diciembre de 2026/);
-    await expect(receipt).toContainText("RUC 20601839281");
+    await expect(receipt).toContainText("RUC 20611017643");
     await expect(receipt.getByRole("button", { name: "Imprimir constancia" })).toBeVisible();
     await page.emulateMedia({ media: "print" });
     await expect(receipt.locator("code")).toBeVisible();

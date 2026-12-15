@@ -3,7 +3,7 @@ import { SITE_URL } from "./env";
 export const SITE = {
   name: "FUNDIGSAC",
   legalName: "FUNDIGSAC S.A.C.",
-  ruc: "20601839281",
+  ruc: "20611017643",
   /** Razón social completa y domicilio para documentos legales (misma fuente que src/lib/site-info.ts). */
   registeredName: "Fundición y Desarrollo de Ingeniería y Gestión S.A.C.",
   address: "Jirón Pacasmayo Mz. E Lt. 12, Cercado de Lima, Lima",

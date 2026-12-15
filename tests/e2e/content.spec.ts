@@ -203,7 +203,7 @@ test.describe("W18 Libro de Reclamaciones", () => {
     await hydrated(page, "#reclamaciones-form");
     const form = page.locator("#reclamaciones-form");
     // Datos del proveedor (Anexo I del D.S. 101-2022-PCM)
-    await expect(form.locator(".lg-provider")).toContainText("20601839281");
+    await expect(form.locator(".lg-provider")).toContainText("20611017643");
     await expect(form.locator(".lg-provider")).toContainText("Fundición y Desarrollo de Ingeniería y Gestión S.A.C.");
     await expect(form.getByRole("radio", { name: /Reclamo/ })).toBeChecked();
     await expect(form.getByText("Disconformidad relacionada con los productos o servicios.")).toBeVisible();
@@ -251,7 +251,7 @@ test.describe("W18 Libro de Reclamaciones", () => {
       await expect(ready.getByRole("link", { name: /Enviar por WhatsApp/ })).toHaveAttribute("href", /^https:\/\/wa\.me\/51908849664\?text=/);
       await expect(ready.locator("pre")).toContainText("Usuario de Prueba");
       await expect(ready.locator("pre")).toContainText("Monto reclamado: S/ 1,500.50");
-      await expect(ready.locator("pre")).toContainText("RUC: 20601839281");
+      await expect(ready.locator("pre")).toContainText("RUC: 20611017643");
       await ready.getByRole("button", { name: "Editar mis datos" }).click();
       await expect(page.locator("#reclamaciones-form")).toBeVisible();
       await expect(form.locator('input[name="nombresYApellidosRazon"]')).toHaveValue("Usuario de Prueba");

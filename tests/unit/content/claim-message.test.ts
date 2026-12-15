@@ -26,7 +26,7 @@ describe("mensaje del libro de reclamaciones", () => {
     expect(subject).toBe("Reclamo FUNDIGSAC: María Pérez Rojas");
     expect(body).toContain("LIBRO DE RECLAMACIONES: HOJA DE RECLAMACIÓN");
     expect(body).toContain("Fecha de registro: 14/10/2026");
-    expect(body).toContain("RUC: 20601839281");
+    expect(body).toContain("RUC: 20611017643");
     expect(body).toContain("Fundición y Desarrollo de Ingeniería y Gestión S.A.C.");
     expect(body).toContain("1. IDENTIFICACIÓN DEL CONSUMIDOR RECLAMANTE");
     expect(body).toContain("Documento: DNI 12345678");

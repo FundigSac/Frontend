@@ -20,7 +20,7 @@ describe("base de conocimiento del asistente", () => {
   });
 
   it("incluye empresa y contacto reales", () => {
-    expect(KNOWLEDGE).toContain("RUC 20601839281");
+    expect(KNOWLEDGE).toContain("RUC 20611017643");
     expect(KNOWLEDGE).toContain("+51 908 849 664");
     expect(KNOWLEDGE).toContain(site.address);
     expect(KNOWLEDGE).toContain("/cotizar");
