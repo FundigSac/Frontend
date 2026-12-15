@@ -245,7 +245,7 @@ export const productOverrides: Record<string, Partial<Product>> = {
   "valvula-flotadora-bridada": { image: img("valvula-flotadora-r2"), variants: dn("DN50", "DN65", "DN80", "DN100", "DN150", "DN200", "DN250", "DN300", "DN350", "DN400"), specs: [["Código", "VFLOT"], ["Rango nominal", "DN50 a DN400"]] },
   "valvula-reductora-de-presion": { image: img("reductora-presion-r2"), variants: dn("DN50", "DN65", "DN80", "DN100", "DN150", "DN200", "DN250", "DN300", "DN350"), specs: [["Código", "VRDP"], ["Rango nominal", "DN50 a DN350"]] },
   "codo-hdpe-termofusion-90-sdr11": { image: img("hdpe-codo-90-r2"), imageIllustrative: false },
-  "codo-hdpe-termofusion-45-sdr11": { image: img("hdpe-codo-45"), imageIllustrative: false },
+  "codo-hdpe-termofusion-45-sdr11": { image: img("hdpe-codo-45-r2"), imageIllustrative: false },
   "maquina-termofusion-hdl-160-2m": {
     name: "Máquina de termofusión HDL, 2 mordazas, timón", image: img("maq-hdl-2m"),
     summary: "Máquina manual de soldar PE con dos mordazas y timón.",
