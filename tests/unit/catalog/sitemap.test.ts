@@ -23,4 +23,12 @@ describe("rutas del catálogo reconstruidas con el diseño del 4 de noviembre", 
     for (const f of FAMILIES) expect(urls).toContain(f.href);
     for (const p of PRODUCTS) expect(urls.includes(`/productos/${p.category}/${p.slug}`), p.slug).toBe(p.indexable !== false);
   });
+
+  it("cada ficha indexable lleva sus fotos en el sitemap", async () => {
+    vi.stubEnv("SITE_INDEXABLE", "true");
+    vi.stubEnv("VERCEL_ENV", "production");
+    const { default: sitemap } = await import("@/app/sitemap");
+    const entries = new Map(sitemap().map((e) => [new URL(e.url).pathname, e.images ?? []]));
+    for (const p of PRODUCTS.filter((x) => x.indexable !== false)) expect(entries.get(`/productos/${p.category}/${p.slug}`)?.length, p.slug).toBeGreaterThan(0);
+  });
 });

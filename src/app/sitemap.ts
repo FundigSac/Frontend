@@ -1,4 +1,5 @@
 import type { MetadataRoute } from "next";
+import { productImageUrls } from "@/modules/catalog/product-images";
 import { CATEGORIES, PRODUCTS } from "@/modules/catalog/registry";
 import { SITE } from "@/shared/config/site";
 import { SITE_INDEXABLE } from "@/shared/config/env";
@@ -10,8 +11,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const paths = [
     ...STATIC,
     ...CATEGORIES.map((c) => `/productos/${c.slug}`),
-    // Solo páginas indexables: las pantallas de referencia llevan noindex.
-    ...PRODUCTS.filter((p) => p.indexable !== false).map((p) => `/productos/${p.category}/${p.slug}`),
   ];
-  return paths.map((path) => ({ url: `${SITE.url}${path}` }));
+  return [
+    ...paths.map((path) => ({ url: `${SITE.url}${path}` })),
+    // Solo páginas indexables: las pantallas de referencia llevan noindex. Cada ficha declara sus fotos para Google Imágenes.
+    ...PRODUCTS.filter((p) => p.indexable !== false).map((p) => ({ url: `${SITE.url}/productos/${p.category}/${p.slug}`, images: productImageUrls(p) })),
+  ];
 }

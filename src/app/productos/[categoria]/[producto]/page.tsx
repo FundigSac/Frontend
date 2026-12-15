@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import type { ComponentType } from "react";
 import { notFound } from "next/navigation";
 import { findCatalogSheet, valveOrderOptions } from "@/modules/catalog/public-catalog";
+import { productImageUrls, productShareImage } from "@/modules/catalog/product-images";
 import { CATEGORIES, PRODUCTS, findProduct, type ProductEntry } from "@/modules/catalog/registry";
 import { findValveSheet } from "@/modules/catalog/valve-sheets";
 import { CatalogSheetView } from "@/screens/islands/catalog-sheet";
@@ -36,7 +37,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const product = findProduct(categoria, producto);
   if (!product) return {};
   return {
-    ...pageMetadata({ title: withBrand(product.title ?? product.name), description: product.description, path: `/productos/${product.category}/${product.slug}` }),
+    ...pageMetadata({ title: withBrand(product.title ?? product.name), description: product.description, path: `/productos/${product.category}/${product.slug}`, image: productShareImage(product) }),
     // Las pantallas de referencia (datos sin validar) no deben aparecer en buscadores aunque el sitio se indexe.
     ...(product.indexable === false ? { robots: { index: false, follow: true } } : {}),
   };
@@ -70,6 +71,7 @@ function specProperties(slug: string) {
  */
 function productJsonLd(product: ProductEntry, categoryName: string, url: string) {
   const properties = specProperties(product.slug);
+  const images = productImageUrls(product);
   return {
     "@context": "https://schema.org",
     "@type": "Product",
@@ -77,7 +79,7 @@ function productJsonLd(product: ProductEntry, categoryName: string, url: string)
     description: product.description,
     url,
     category: categoryName,
-    ...(product.image ? { image: `${SITE.url}${product.image}` } : {}),
+    ...(images.length > 0 ? { image: images } : {}),
     ...(product.sku ? { sku: product.sku } : {}),
     ...(product.brand ? { brand: { "@type": "Brand", name: product.brand } } : {}),
     ...(properties.length > 0 ? { additionalProperty: properties } : {}),
