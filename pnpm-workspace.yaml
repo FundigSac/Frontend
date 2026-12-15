@@ -19,3 +19,6 @@ minimumReleaseAgeExclude:
   - next@16.4.2
   - '@next/eslint-plugin-next@16.4.2'
   - eslint-config-next@16.4.2
+overrides:
+  # GHSA-w74x-v6f9-j3xg, GHSA-wjr9-j795-jxcr: ajv 8 acepta la 3.1.9 corregida
+  fast-uri@3: ^3.1.9
